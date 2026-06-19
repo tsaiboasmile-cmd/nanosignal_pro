@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+ENV/
+
+# Python Compilation Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Metadata
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
+
+# IDE Configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output figures and temporary files
+*.pdf
+*.svg
+*.png
+*_metadata.json
+*_data.csv
+
+# Keep sample data if generated for testing
+!sample_data.csv
